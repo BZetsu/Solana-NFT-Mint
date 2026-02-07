@@ -22,7 +22,7 @@ umi.use(signerIdentity(signer));
              name: "MyRug",
              symbol: "MRUG",
              description: "A Multi Coloured Digital Rug",
-             image: "image",
+             image: image,
              attributes: [
                  {trait_type: 'Red',value: '13'},
              ],
@@ -30,7 +30,7 @@ umi.use(signerIdentity(signer));
                 files: [
                      {
                          type: "image/png",
-                         uri: "image"
+                         uri: image
                      },
                  ]
              },

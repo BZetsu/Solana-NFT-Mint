@@ -10,7 +10,7 @@ const commitment: Commitment = "confirmed";
 const connection = new Connection("https://api.devnet.solana.com", commitment);
 
 // Mint address
-const mint = new PublicKey("GhRm57DXWR5iwYmviozCg31KDaCjzcN5Gonw316XawSr");
+const mint = new PublicKey("GqZHgnkwaghwzXFogb6Rovxgsh2fuzY1ahHZ8ZFhvw5N");
 
 // Recipient address
 const to = new PublicKey("7UgvM278LUwiEkWvoT15ySt4bH9ppP2N25q9EXKd7roJ");
@@ -37,7 +37,7 @@ const to = new PublicKey("7UgvM278LUwiEkWvoT15ySt4bH9ppP2N25q9EXKd7roJ");
             sourceAta.address,
             toWalletAta.address,
             keypair,
-            1e6
+            1
         )
 
         console.log(tx);

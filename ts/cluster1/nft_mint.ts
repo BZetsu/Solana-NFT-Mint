@@ -21,7 +21,7 @@ const mint = generateSigner(umi);
         {mint,
             name: "MyRug",
             symbol: "MRUG",
-            uri: "https://gateway.irys.xyz/GJLhmYaBbLe8cr7hJxgzerxxKKtQpzgSJNFbMK9JGqdk",
+            uri: "https://gateway.irys.xyz/C1v1mb5TQZ1KgBwmu4S2B6kfC25ABCwhFGYvqf4SUBLC",
             sellerFeeBasisPoints: percentAmount(5)
         }
      )
